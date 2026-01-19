@@ -1,0 +1,225 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+header {
+    background: #b30000;
+    color: white;
+    padding: 25px;
+}
+
+.hero {
+    background-image: url("https://images.unsplash.com/photo-1512389142860-9c449e58a543");
+    background-size: cover;
+    background-position: center;
+}
+
+nav {
+    background: #333;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcccc;
+}
+
+section {
+    background: white;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.content-img {
+    width: 80%;
+    max-width: 600px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+footer {
+    background: #333;
+    color: white;
+    padding: 15px;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    margin: 0;
+}
+
+.schedule {
+    max-width: 1000px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.sub-title {
+    color: #e63946;
+    letter-spacing: 2px;
+}
+
+.schedule h1 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+/* Date Tabs */
+.date-tabs {
+    margin-bottom: 40px;
+}
+
+.date-tabs button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    margin: 0 8px;
+    cursor: pointer;
+    background: #f1f1f1;
+    font-weight: bold;
+}
+
+.date-tabs .active {
+    background: #e63946;
+    color: white;
+}
+
+/* Event Cards */
+.event-card {
+    display: flex;
+    align-items: center;
+    background: #f6fbfb;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    gap: 20px;
+}
+
+.event-card img {
+    width: 180px;
+    border-radius: 10px;
+}
+
+.event-info {
+    text-align: left;
+    flex: 1;
+}
+
+.event-info h3 {
+    margin: 0 0 8px;
+}
+
+.event-info p {
+    margin: 0 0 10px;
+    color: #555;
+}
+
+.event-info span {
+    font-size: 14px;
+    color: #2a9d8f;
+}
+
+/* Book Button */
+.book-btn {
+    background: #2ecc71;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.book-btn:hover {
+    background: #27ae60;
+}
+/* Pricing Section */
+.pricing {
+    text-align: center;
+    padding: 70px 20px;
+    background: #fff;
+}
+
+.sub-title {
+    color: #e63946;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.pricing h1 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+/* Cards Container */
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Individual Card */
+.price-card {
+    background: #ffffff;
+    width: 280px;
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.price-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Icon */
+.icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* Price */
+.price-card h2 {
+    color: #e63946;
+    font-size: 36px;
+    margin: 10px 0 20px;
+}
+
+/* Features */
+.price-card ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+.price-card ul li {
+    margin: 8px 0;
+    color: #555;
+    text-align: left;
+}
+
+/* Button */
+.price-card button {
+    background: #e63946;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.price-card button:hover {
+    background: #c62828;
+}
